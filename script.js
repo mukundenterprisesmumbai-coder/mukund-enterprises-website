@@ -122,7 +122,8 @@ window.addEventListener('load', () => slides.forEach((s, i) => {
   img.onerror = () => { tries.shift(); if (tries.length) img.src = tries[0]; };
   img.src = tries[0];
 }));
-if (slides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+// keeps changing even when the phone asks for less motion (battery saver etc.); the fade is switched off in style.css then
+if (slides.length > 1) {
   let cur = 0;
   setInterval(() => {
     const next = (cur + 1) % slides.length;
@@ -133,7 +134,7 @@ if (slides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').
   }, 2000);
 }
 
-// page-header photo slideshow (Products, About, FAQ, Contact): a new photo every 3 seconds, dots to jump, pauses while the pointer is over it
+// page-header photo slideshow (Products, About, FAQ, Contact and every landing page; see tools/add-hero-galleries.py): a new photo every 3 seconds, dots to jump, pauses while the pointer is over it
 document.querySelectorAll('.hero-gallery').forEach(g => {
   const gs = [...g.querySelectorAll('.gslide')];
   if (gs.length < 2) return;
@@ -155,9 +156,10 @@ document.querySelectorAll('.hero-gallery').forEach(g => {
     dots.appendChild(b);
   });
   g.appendChild(dots);
-  g.addEventListener('mouseenter', () => paused = true);
-  g.addEventListener('mouseleave', () => paused = false);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // pause only for a real mouse: on phones a tap would otherwise stop the slideshow for good
+  g.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') paused = true; });
+  g.addEventListener('pointerleave', () => paused = false);
+  // keeps changing even when the phone asks for less motion (battery saver etc.); style.css then swaps photos without the fade
   window.addEventListener('load', () => preload(1));
   setInterval(() => {
     if (paused || document.hidden) return;

@@ -355,3 +355,7 @@ if __name__ == "__main__":
         (ROOT / "parties" / f"{d['slug']}.html").write_text(party_page(d), encoding="utf-8")
     (ROOT / "political-party-umbrellas.html").write_text(hub_page(), encoding="utf-8")
     print(f"wrote {len(PARTIES)} party pages + hub")
+
+# give the new page headers their photo slideshow
+import runpy as _r, os as _o
+_r.run_path(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "add-hero-galleries.py"), run_name="__main__")
