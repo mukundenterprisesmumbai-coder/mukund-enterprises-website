@@ -396,3 +396,7 @@ pillar = f"""<!doctype html>
 {root_footer}"""
 open(f"{ROOT}/2-day-delivery.html", "w", encoding="utf-8").write(pillar)
 print("pillar", len(html.unescape(P_TITLE)), len(P_DESC))
+
+# give the new page headers their photo slideshow
+import runpy as _r, os as _o
+_r.run_path(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "add-hero-galleries.py"), run_name="__main__")
