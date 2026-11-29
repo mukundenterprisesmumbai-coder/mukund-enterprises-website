@@ -12,7 +12,7 @@ import html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://shadowumbrellas.in/"
 TPL = (ROOT / "elections/uttar-pradesh.html").read_text(encoding="utf-8")
-HEAD_LINKS = re.search(r'(<link rel="icon".*?<link rel="stylesheet" href="../style.css">)', TPL, re.S).group(1)
+HEAD_LINKS = re.search(r'(<link rel="icon".*?<link rel="stylesheet" href="../style.css[^"]*">)', TPL, re.S).group(1)
 HEADER = re.search(r"(<header>.*?</header>)", TPL, re.S).group(1)
 FOOTER = re.search(r"(<footer>.*?</html>)", TPL, re.S).group(1)
 
