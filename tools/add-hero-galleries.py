@@ -37,9 +37,9 @@ P = {  # photo: (path, alt, width, height)
  "long":       ("assets/products/long-straight-umbrella.jpg", "Long straight J-handle umbrella", 800, 800),
  "transparent":("assets/products/transparent-umbrella.jpg", "Transparent umbrella", 800, 800),
  "kids":       ("assets/products/kids-umbrella.jpg", "Kids umbrella", 800, 800),
- "assembly":   ("assets/factory/assembly-line-colourful-umbrellas.jpg", "Umbrella assembly line at the Bhiwandi factory", 1200, 650),
- "stitching":  ("assets/factory/production-floor-stitching.jpg", "Production floor: stitching umbrellas", 1200, 572),
- "stockroom":  ("assets/factory/shadow-umbrella-stock-room.jpg", "Shadow umbrella stock room", 1200, 825),
+ "assembly":   ("assets/factory/assembly-line-colourful-umbrellas-v2.jpg", "Umbrella assembly line at the Bhiwandi factory", 1394, 768),
+ "stitching":  ("assets/factory/production-floor-stitching-v2.jpg", "Production floor: stitching umbrellas", 1376, 768),
+ "stockroom":  ("assets/factory/shadow-umbrella-stock-room-v2.jpg", "Shadow umbrella stock room", 1160, 768),
  "packing":    ("assets/factory/finishing-and-packing.jpg", "Finishing and packing umbrellas", 1200, 648),
 }
 
