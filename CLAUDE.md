@@ -38,3 +38,7 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 - `political-party-umbrellas.html` (hub) and `parties/*.html` (12 parties) are built by `python3 tools/gen-party-pages.py`. Edit the `PARTIES` list there and re-run; don't edit the HTML by hand.
 - Party names and symbols appear in text only. Never add party logos or symbol artwork. Every page carries the "not affiliated with any party" line.
 - Linked from `industries/election-campaigns.html`, each `elections/*.html` page ("By party" block), `areas-we-serve.html` and `sitemap.xml`.
+
+## What's new page (8 Dec 2026)
+- `whats-new.html` shows the daily Google Business Profile posts, newest first. Built by `python3 tools/gen-whats-new.py` from `tools/whats-new-posts.json` (also updates its `sitemap.xml` date); add a post at the top of the JSON and re-run, don't edit the HTML by hand.
+- Linked from every footer ("Explore" → What's new).
