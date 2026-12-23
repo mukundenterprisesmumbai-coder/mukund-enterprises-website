@@ -38,7 +38,10 @@ ul { list-style: none; }
 header { position: sticky; top: 0; z-index: 20; background: var(--black); color: #fff; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 80px; }
 .logo { font-weight: 700; font-size: 1.05rem; line-height: 1.15; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
-.logo small { display: block; font-size: .56rem; font-weight: 400; letter-spacing: .34em; color: #bbb; margin-top: 3px; }
+.logo small { display: block; font-size: .56rem; font-weight: 400; letter-spacing: .16em; color: #bbb; margin-top: 4px; line-height: 1.6; white-space: nowrap; }
+.logo small .tl { font-style: normal; }
+/* narrower screens: tagline on two lines so it never runs into the menu */
+@media (max-width: 1150px) { .logo small .tl { display: block; height: 0; overflow: hidden; } }
 nav ul { display: flex; gap: 6px; align-items: center; }
 nav a { display: block; padding: 8px 16px; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: #ddd; position: relative; }
 nav a:hover, nav a.active { color: #fff; }
@@ -73,11 +76,30 @@ em { font-style: normal; color: var(--accent); }
 .hero-slides { position: absolute; inset: 0; z-index: 0; }
 .hero-slides .slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 1s ease; }
 .hero-slides .slide.on { opacity: 1; }
-.hero-slides .slide.first { background-image: url('assets/hero/terrace-v2.jpg'); background-image: image-set(url('assets/hero/terrace-v2.avif') type('image/avif'), url('assets/hero/terrace-v2.webp') type('image/webp'), url('assets/hero/terrace-v2.jpg') type('image/jpeg')); }
+.hero-slides .slide.first { background-image: url('assets/hero/home-01-market.jpg'); background-image: image-set(url('assets/hero/home-01-market.avif') type('image/avif'), url('assets/hero/home-01-market.webp') type('image/webp'), url('assets/hero/home-01-market.jpg') type('image/jpeg')); }
 .hero-slides::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(27,42,74,.78) 0%, rgba(27,42,74,0) 32%), linear-gradient(90deg, rgba(27,42,74,.80) 0%, rgba(27,42,74,.55) 40%, rgba(27,42,74,.12) 75%, rgba(27,42,74,0) 100%); }
+/* home: headline and line change with each photo */
+.home-hero .hero-h, .home-hero .lead { transition: opacity .45s ease; max-width: 620px; }
+.home-hero .hero-h { max-width: 780px; font-weight: 700; line-height: 1.12; letter-spacing: -.01em; color: #fff; font-size: clamp(2.5rem, 6.2vw, 4.9rem); margin: 0; }
+.home-hero .hero-h em { text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+.home-hero h1.eyebrow { line-height: 1.5; max-width: 780px; }
+.home-hero .hero-h.swap, .home-hero .lead.swap { opacity: 0; }
+.home-hero .hero-h { min-height: 2.3em; }
+.home-hero .lead { min-height: 3.4em; }
+/* links strip under the home hero */
+.hero-links { background: #1B2A4A; color: #d9e0ef; padding: 28px 0 34px; border-top: 1px solid rgba(255,255,255,.08); }
+.hero-links .hl-intro { max-width: 900px; margin-bottom: 4px; font-size: .95rem; }
+.hero-links a { color: #fff; }
+.hero-links .need-links { margin: 14px 0 0; max-width: none; }
 @media (max-width: 760px) {
-  .hero-slides .slide.first { background-image: url('assets/hero/terrace-phone-v2.jpg'); background-image: image-set(url('assets/hero/terrace-phone-v2.webp') type('image/webp'), url('assets/hero/terrace-phone-v2.jpg') type('image/jpeg')); }
-  .hero-slides::after { background: linear-gradient(180deg, rgba(27,42,74,.55) 0%, rgba(27,42,74,.68) 55%, rgba(27,42,74,.7) 100%); }
+  /* phones: the photo sits as a sharp full-width band at the top (same 2:1 shape, never zoomed), text below on navy */
+  .hero.home-hero { padding-top: calc(50vw + 26px); background: #1B2A4A; }
+  .home-hero .hero-slides { inset: 0 0 auto 0; height: 50vw; }
+  .hero-slides .slide.first { background-image: url('assets/hero/home-01-market-phone.jpg'); background-image: image-set(url('assets/hero/home-01-market-phone.avif') type('image/avif'), url('assets/hero/home-01-market-phone.webp') type('image/webp'), url('assets/hero/home-01-market-phone.jpg') type('image/jpeg')); }
+  .home-hero .hero-slides::after { background: linear-gradient(180deg, rgba(27,42,74,0) 72%, #1B2A4A 100%); }
+  .home-hero .hero-h { min-height: 4.5em; }
+  .home-hero .lead { min-height: 3.4em; }
+  .home-hero .eyebrow { font-size: .8rem !important; }
 }
 .hero > .wrap { position: relative; z-index: 1; }
 .hero-slides ~ .wrap h1 em { text-shadow: 0 1px 6px rgba(0,0,0,.6); }
@@ -377,7 +399,7 @@ a.stat { color: inherit; }
 .has-gallery h1 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); }
 .hero-gallery { position: relative; aspect-ratio: 1 / 1; width: 100%; max-width: 460px; justify-self: end; border-radius: 6px; overflow: hidden; background: #172440; box-shadow: 0 18px 44px rgba(0,0,0,.35); border: 3px solid rgba(255,255,255,.14); }
 .hero-gallery.wide { aspect-ratio: 3 / 2; max-width: 560px; }
-.hero-gallery .gslide { position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; }
+.hero-gallery .gslide, .hero-gallery picture.gslide { display: block; position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; }
 .hero-gallery .gslide.on { opacity: 1; }
 .hero-gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hero-gallery .gdots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 4px; z-index: 2; }

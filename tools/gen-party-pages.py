@@ -271,9 +271,10 @@ def party_page(d):
 def hub_page():
     p = ""
     url = SITE + "political-party-umbrellas"
-    title = "Political Party Umbrellas, Printed with Symbol"
-    desc = "Party umbrellas, canopy tents and gazebos printed with party colours, symbol and candidate name for BJP, Congress, AAP, SP, Shiv Sena, DMK and more."
+    title = "Political Party Umbrella Manufacturer – Printed with Symbol"
+    desc = "Party umbrella manufacturer in Mumbai: umbrellas, canopies and gazebos printed with party colours, symbol and candidate name. Bulk orders, all-India delivery."
     faqs = [
+        ("Are you a manufacturer of political party umbrellas?", "Yes. We stitch and print party umbrellas in our own factory in Bhiwandi, near Mumbai, with a booking office in Kalbadevi. During the season the factory runs round the clock, so large campaign orders are made in-house without waiting for an outside printer."),
         ("Which parties do you print umbrellas for?", "Any registered party, independent candidates and their campaign agencies. Regular orders come from BJP, Congress, AAP, Samajwadi Party, BSP, Shiv Sena, NCP, MNS, TMC, DMK, AIADMK and Akali Dal units."),
         ("Who can order party-printed umbrellas?", "Party units, candidates and their campaign agencies. Please send the artwork approved by your party office; we print it for you but don't supply party artwork or sell symbol-printed stock to the public."),
         ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents and gazebos: from 1 piece."),
@@ -322,6 +323,12 @@ def hub_page():
   <div class="wrap two">
     <div><p class="eyebrow">What to order</p><h2>Campaign <em>material</em></h2></div>
     <div>{products_table(p)}</div>
+  </div>
+</section>
+<section>
+  <div class="wrap two">
+    <div><h2>Political party umbrella manufacturer in <em>Mumbai</em></h2></div>
+    <div><p>We are a manufacturer, not a trader. Party umbrellas, canopy tents and gazebos are stitched and printed in our own Bhiwandi factory, with a booking office in Kalbadevi, Mumbai and a shop in Dombivli West. Campaign agencies and party units in Maharashtra get printed stock within 2 days of mock-up approval for standard sizes; other states receive it by transport or courier.</p><p>We have been in the umbrella trade for over a decade, and our founder has around 35 years in the industry. Every order comes with a GST invoice for the election expenditure account. Also see <a href="industries/election-campaigns.html">election campaign material</a> and <a href="umbrella-manufacturers-mumbai.html">umbrella wholesale in Mumbai</a>.</p></div>
   </div>
 </section>
 <section class="alt">

@@ -106,7 +106,7 @@ if (form) {
     btn.disabled = false; btn.firstChild.textContent = 'Send message';
   });
 }
-// home page hero: photos fade into each other (1 second fade, a new photo every 2 seconds)
+// home page hero: photos fade into each other (1 second fade, a new photo and headline every 5 seconds)
 const slides = document.querySelectorAll('.hero-slides .slide');
 const ready = new Set([0]);
 // load the later photos after the page is ready, and only show a photo once it has fully loaded
@@ -123,15 +123,23 @@ window.addEventListener('load', () => slides.forEach((s, i) => {
   img.src = tries[0];
 }));
 // keeps changing even when the phone asks for less motion (battery saver etc.); the fade is switched off in style.css then
+// each photo brings its own short headline and line (data-h / data-l on the slide)
 if (slides.length > 1) {
   let cur = 0;
+  const hh = document.getElementById('hero-h'), hl = document.getElementById('hero-l');
   setInterval(() => {
     const next = (cur + 1) % slides.length;
     if (!ready.has(next)) return;
     slides[cur].classList.remove('on');
     cur = next;
     slides[cur].classList.add('on');
-  }, 2000);
+    const s = slides[cur];
+    if (hh && s.dataset.h) {
+      hh.classList.add('swap'); if (hl) hl.classList.add('swap');
+      setTimeout(() => { hh.innerHTML = s.dataset.h; if (hl && s.dataset.l) hl.textContent = s.dataset.l;
+        hh.classList.remove('swap'); if (hl) hl.classList.remove('swap'); }, 450);
+    }
+  }, 5000);
 }
 
 // page-header photo slideshow (Products, About, FAQ, Contact and every landing page; see tools/add-hero-galleries.py): a new photo every 3 seconds, dots to jump, pauses while the pointer is over it
