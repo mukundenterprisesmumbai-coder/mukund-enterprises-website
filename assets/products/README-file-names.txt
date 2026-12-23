@@ -6,7 +6,7 @@ capsule-umbrella.jpg
 ladies-shehenshaah-umbrella.jpg
 satin-print-2-fold-umbrella.jpg
 golf-umbrella.jpg
-promotional-umbrella.jpg
+promotional-umbrella-v2.jpg
 27-inch-3-fold-piping-umbrella.jpg
 24-inch-2-fold-piping-umbrella.jpg
 27-inch-3-fold-satin-umbrella.jpg
@@ -24,7 +24,7 @@ reverse-umbrella.jpg
 uv-sun-umbrella.jpg
 windproof-umbrella.jpg
 logo-printed-umbrella.jpg
-corporate-gift-umbrella.jpg
+corporate-gift-umbrella-v2.jpg
 promotional-umbrella-with-stand.jpg
 vendor-umbrella.jpg
 garden-umbrella-with-stand.jpg

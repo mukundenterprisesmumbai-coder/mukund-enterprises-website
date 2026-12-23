@@ -122,7 +122,7 @@ def head(title, desc, url, p, schemas):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}assets/products/promotional-umbrella.jpg">
+<meta property="og:image" content="{SITE}assets/products/promotional-umbrella-v2.jpg">
 <meta property="og:url" content="{url}">
 {links}
 {s}

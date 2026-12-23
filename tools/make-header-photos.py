@@ -31,10 +31,11 @@ SRC = {
  "factory-stock": "assets/factory/shadow-umbrella-stock-room-v2.jpg",
 }
 PAD = {
- "fedbank": "assets/branding/fedbank-promotional-umbrella.jpg",
- "gmmco": "assets/branding/gmmco-cat-promotional-umbrella.jpg",
- "rayos": "assets/branding/rayos-promotional-umbrella.jpg",
- "arvind": "assets/branding/arvind-maurizio-promotional-umbrella.jpg",
+ # client designs shown on an open umbrella (owner's mockups, 23 Dec 2026; replaced the flat panel layouts)
+ "fedbank-open": "assets/branding/fedbank-promotional-umbrella-open.jpg",
+ "gmmco-open": "assets/branding/gmmco-cat-promotional-umbrella-open.jpg",
+ "rayos-open": "assets/branding/rayos-promotional-umbrella-open.jpg",
+ "arvind-open": "assets/branding/arvind-maurizio-promotional-umbrella-open.jpg",
  "garden-plain": "assets/google/garden-umbrella.jpg",
  "gazebo-plain": "assets/google/gazebo-tent.jpg",
  "canopy-plain": "assets/google/promotional-canopy-tent.jpg",

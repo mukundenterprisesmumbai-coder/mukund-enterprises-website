@@ -20,6 +20,7 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 - Before adding a photo, check its real format (owner's photos are sometimes PNGs renamed to .jpg). Convert to a real JPEG, max 800×800, quality ~82, progressive — target under ~150 KB.
 - After adding or replacing any photo in `assets/products`, `assets/branding`, `assets/factory` or `assets/hero`, run `python3 tools/make-avif.py` (needs Pillow with AVIF). It makes the smaller AVIF copies at the same pixel size. Pages show them through `<picture><source type="image/avif" ...>` around the `<img>`, with the JPG as fallback; new `<img>` tags for these photos should get the same wrapper.
 - Browser caching is set in `_headers`: photos are cached for 30 days, so give a replaced photo a new file name.
+- Client designs (23 Dec 2026): Fedbank, Gmmco CAT, Arvind Maurizio and rayOs are shown as open-umbrella mockups (`assets/branding/*-promotional-umbrella-open.jpg`, header keys `*-open`), not the flat panel layouts (those are in git history). The Promotional and Corporate gift product photos reuse the Fedbank and Arvind mockups as `promotional-umbrella-v2.jpg` and `corporate-gift-umbrella-v2.jpg`.
 
 ## Speed
 - Poppins is self-hosted in `assets/fonts/` (latin + latin-ext, weights 400-700); every page preloads the 4 latin files. Don't add Google Fonts links back.
