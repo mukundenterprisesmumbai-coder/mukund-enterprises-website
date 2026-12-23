@@ -73,13 +73,28 @@ em { font-style: normal; color: var(--accent); }
 .hero-slides { position: absolute; inset: 0; z-index: 0; }
 .hero-slides .slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 1s ease; }
 .hero-slides .slide.on { opacity: 1; }
-.hero-slides .slide.first { background-image: url('assets/hero/market-umbrellas.jpg'); background-image: image-set(url('assets/hero/market-umbrellas.avif') type('image/avif'), url('assets/hero/market-umbrellas.webp') type('image/webp'), url('assets/hero/market-umbrellas.jpg') type('image/jpeg')); }
+.hero-slides .slide.first { background-image: url('assets/hero/home-01-market.jpg'); background-image: image-set(url('assets/hero/home-01-market.avif') type('image/avif'), url('assets/hero/home-01-market.webp') type('image/webp'), url('assets/hero/home-01-market.jpg') type('image/jpeg')); }
 .hero-slides::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(27,42,74,.78) 0%, rgba(27,42,74,0) 32%), linear-gradient(90deg, rgba(27,42,74,.80) 0%, rgba(27,42,74,.55) 40%, rgba(27,42,74,.12) 75%, rgba(27,42,74,0) 100%); }
+/* home: headline and line change with each photo */
+.home-hero h1, .home-hero .lead { transition: opacity .45s ease; max-width: 620px; }
+.home-hero h1 { max-width: 780px; }
+.home-hero h1.swap, .home-hero .lead.swap { opacity: 0; }
+.home-hero h1 { min-height: 2.3em; }
+.home-hero .lead { min-height: 3.4em; }
+/* links strip under the home hero */
+.hero-links { background: #1B2A4A; color: #d9e0ef; padding: 28px 0 34px; border-top: 1px solid rgba(255,255,255,.08); }
+.hero-links .hl-intro { max-width: 900px; margin-bottom: 4px; font-size: .95rem; }
+.hero-links a { color: #fff; }
+.hero-links .need-links { margin: 14px 0 0; max-width: none; }
 @media (max-width: 760px) {
-  .hero-slides .slide.first { background: url('assets/hero/market-umbrellas-phone.webp') center bottom / 100% auto no-repeat, url('assets/hero/market-umbrellas-blur.webp') center top / cover; }
-  /* phones: room under the stats for the sharp full-width banner photo */
-  .hero-slides ~ .wrap { margin-bottom: 50vw; }
-  .hero-slides::after { background: linear-gradient(180deg, rgba(27,42,74,.55) 0%, rgba(27,42,74,.7) calc(100% - 50vw - 70px), rgba(27,42,74,0) calc(100% - 50vw + 20px)); }
+  /* phones: the photo sits as a sharp full-width band at the top (same 2:1 shape, never zoomed), text below on navy */
+  .hero.home-hero { padding-top: calc(50vw + 26px); background: #1B2A4A; }
+  .home-hero .hero-slides { inset: 0 0 auto 0; height: 50vw; }
+  .hero-slides .slide.first { background-image: url('assets/hero/home-01-market-phone.jpg'); background-image: image-set(url('assets/hero/home-01-market-phone.avif') type('image/avif'), url('assets/hero/home-01-market-phone.webp') type('image/webp'), url('assets/hero/home-01-market-phone.jpg') type('image/jpeg')); }
+  .home-hero .hero-slides::after { background: linear-gradient(180deg, rgba(27,42,74,0) 72%, #1B2A4A 100%); }
+  .home-hero h1 { min-height: 4.5em; }
+  .home-hero .lead { min-height: 3.4em; }
+  .home-hero .eyebrow { font-size: .8rem !important; }
 }
 .hero > .wrap { position: relative; z-index: 1; }
 .hero-slides ~ .wrap h1 em { text-shadow: 0 1px 6px rgba(0,0,0,.6); }
