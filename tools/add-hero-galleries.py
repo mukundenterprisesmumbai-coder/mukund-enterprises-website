@@ -81,6 +81,7 @@ def page_set(rel):
         "promotional-garden-umbrellas.html": "garden",
         "canopy-tent-printing.html": "canopy",
         "gazebo-tents.html": "canopy",
+        "gazebo-tent-colours.html": "canopy",
         "big-umbrella-for-stall.html": "stall",
         "industries/banks-nbfc-insurance.html": "banks",
         "industries/hotels-resorts-cafes.html": "hotels",
