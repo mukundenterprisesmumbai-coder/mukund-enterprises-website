@@ -38,7 +38,7 @@ ul { list-style: none; }
 header { position: sticky; top: 0; z-index: 20; background: var(--black); color: #fff; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 80px; }
 .logo { font-weight: 700; font-size: 1.05rem; line-height: 1.15; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
-.logo small { display: block; font-size: .56rem; font-weight: 400; letter-spacing: .34em; color: #bbb; margin-top: 3px; }
+.logo small { display: block; font-size: .56rem; font-weight: 400; letter-spacing: .16em; color: #bbb; margin-top: 4px; line-height: 1.6; }
 nav ul { display: flex; gap: 6px; align-items: center; }
 nav a { display: block; padding: 8px 16px; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: #ddd; position: relative; }
 nav a:hover, nav a.active { color: #fff; }
