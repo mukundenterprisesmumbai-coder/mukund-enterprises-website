@@ -26,8 +26,8 @@ posts = json.loads((ROOT / "tools/whats-new-posts.json").read_text(encoding="utf
 posts.sort(key=lambda p: p["date"], reverse=True)
 
 TITLE = "What's New: Umbrella and Tent Updates from Our Factory"
-DESC = ("Latest updates from Mukund Enterprises: promotional umbrellas, garden umbrellas, "
-        "gazebo and canopy tents made in our Bhiwandi factory, with logo printing and delivery across India.")
+DESC = ("Latest from Mukund Enterprises: promotional and garden umbrellas, gazebo and canopy "
+        "tents from our Bhiwandi factory. Logo printing, all-India delivery.")
 URL = SITE + "whats-new"
 E = html.escape
 
