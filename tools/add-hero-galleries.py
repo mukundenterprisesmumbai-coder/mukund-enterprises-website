@@ -62,6 +62,7 @@ SETS = {
  "bulk":      ["factory-assembly", "factory-stock", "factory-stitching", "fedbank", "gmmco", "factory-packing"],
  "monsoon":   ["rain", "rain-walk", "umbrella-street", "umbrella-sky", "factory-stitching", "factory-stock"],
  "branding":  ["fedbank", "gmmco", "rayos", "arvind", "factory-assembly", "umbrella-street"],
+ "wholesale": ["factory-stock", "rain-walk", "factory-assembly", "umbrella-street", "rain", "factory-packing"],
  "mix":       ["rainbow-beach", "terrace", "canopy-tents", "rain", "fedbank", "lawn"],
 }
 
@@ -94,6 +95,7 @@ def page_set(rel):
         "guides/garden-umbrella-buying-guide.html": "garden",
         "guides/canopy-tent-vs-gazebo.html": "canopy",
         "buying-guides.html": "mix",
+        "umbrella-manufacturers-mumbai.html": "wholesale",
     }.get(rel)
 
 def gallery(rel, keys):
