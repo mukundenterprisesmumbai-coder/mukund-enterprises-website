@@ -76,10 +76,12 @@ em { font-style: normal; color: var(--accent); }
 .hero-slides .slide.first { background-image: url('assets/hero/home-01-market.jpg'); background-image: image-set(url('assets/hero/home-01-market.avif') type('image/avif'), url('assets/hero/home-01-market.webp') type('image/webp'), url('assets/hero/home-01-market.jpg') type('image/jpeg')); }
 .hero-slides::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(27,42,74,.78) 0%, rgba(27,42,74,0) 32%), linear-gradient(90deg, rgba(27,42,74,.80) 0%, rgba(27,42,74,.55) 40%, rgba(27,42,74,.12) 75%, rgba(27,42,74,0) 100%); }
 /* home: headline and line change with each photo */
-.home-hero h1, .home-hero .lead { transition: opacity .45s ease; max-width: 620px; }
-.home-hero h1 { max-width: 780px; }
-.home-hero h1.swap, .home-hero .lead.swap { opacity: 0; }
-.home-hero h1 { min-height: 2.3em; }
+.home-hero .hero-h, .home-hero .lead { transition: opacity .45s ease; max-width: 620px; }
+.home-hero .hero-h { max-width: 780px; font-weight: 700; line-height: 1.12; letter-spacing: -.01em; color: #fff; font-size: clamp(2.5rem, 6.2vw, 4.9rem); margin: 0; }
+.home-hero .hero-h em { text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+.home-hero h1.eyebrow { line-height: 1.5; max-width: 780px; }
+.home-hero .hero-h.swap, .home-hero .lead.swap { opacity: 0; }
+.home-hero .hero-h { min-height: 2.3em; }
 .home-hero .lead { min-height: 3.4em; }
 /* links strip under the home hero */
 .hero-links { background: #1B2A4A; color: #d9e0ef; padding: 28px 0 34px; border-top: 1px solid rgba(255,255,255,.08); }
@@ -92,7 +94,7 @@ em { font-style: normal; color: var(--accent); }
   .home-hero .hero-slides { inset: 0 0 auto 0; height: 50vw; }
   .hero-slides .slide.first { background-image: url('assets/hero/home-01-market-phone.jpg'); background-image: image-set(url('assets/hero/home-01-market-phone.avif') type('image/avif'), url('assets/hero/home-01-market-phone.webp') type('image/webp'), url('assets/hero/home-01-market-phone.jpg') type('image/jpeg')); }
   .home-hero .hero-slides::after { background: linear-gradient(180deg, rgba(27,42,74,0) 72%, #1B2A4A 100%); }
-  .home-hero h1 { min-height: 4.5em; }
+  .home-hero .hero-h { min-height: 4.5em; }
   .home-hero .lead { min-height: 3.4em; }
   .home-hero .eyebrow { font-size: .8rem !important; }
 }
