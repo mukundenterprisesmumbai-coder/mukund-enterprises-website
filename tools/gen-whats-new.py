@@ -24,6 +24,10 @@ FOOTER = FOOTER.replace('data-wa="Hi, I have an enquiry."', 'data-wa="Hi, I saw 
 
 posts = json.loads((ROOT / "tools/whats-new-posts.json").read_text(encoding="utf-8"))["posts"]
 posts.sort(key=lambda p: p["date"], reverse=True)
+# a photo name that isn't in assets/products would show a broken picture (renamed photos get a -v2 name: see README-file-names.txt)
+missing = sorted({p["photo"] for p in posts if not (ROOT / "assets/products" / f"{p['photo']}.jpg").exists()})
+if missing:
+    raise SystemExit("photo not found in assets/products: " + ", ".join(missing) + " (pick a name from assets/products/README-file-names.txt)")
 
 TITLE = "What's New: Umbrella and Tent Updates from Our Factory"
 DESC = ("Latest from Mukund Enterprises: promotional and garden umbrellas, gazebo and canopy "
