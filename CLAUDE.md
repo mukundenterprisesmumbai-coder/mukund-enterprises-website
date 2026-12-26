@@ -20,6 +20,8 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 - Before adding a photo, check its real format (owner's photos are sometimes PNGs renamed to .jpg). Convert to a real JPEG, max 800×800, quality ~82, progressive — target under ~150 KB.
 - After adding or replacing any photo in `assets/products`, `assets/branding`, `assets/factory` or `assets/hero`, run `python3 tools/make-avif.py` (needs Pillow with AVIF). It makes the smaller AVIF copies at the same pixel size. Pages show them through `<picture><source type="image/avif" ...>` around the `<img>`, with the JPG as fallback; new `<img>` tags for these photos should get the same wrapper.
 - Browser caching is set in `_headers`: photos are cached for 30 days, so give a replaced photo a new file name.
+- Client designs (23 Dec 2026): Fedbank, Gmmco CAT, Arvind Maurizio and rayOs are shown as open-umbrella mockups (`assets/branding/*-promotional-umbrella-open.jpg`, header keys `*-open`), not the flat panel layouts (those are in git history). The Promotional and Corporate gift product photos reuse the Fedbank and Arvind mockups as `promotional-umbrella-v2.jpg` and `corporate-gift-umbrella-v2.jpg`.
+- Header slideshows (26 Dec 2026): the stall, gazebo (+ colours), canopy printing, garden and promotional pages, and the two guides sharing their sets, show the owner's Mukund-100 photos (AI images carrying the Mukund Enterprises logo; keys in `M100_KEYS` in `tools/make-header-photos.py`, sources in `/mnt/project-files/product-pages/mukund-100-header/`). Alt texts describe the scene only, never "our shop/order/factory". `FIRST` in `tools/add-hero-galleries.py` sets the photo a page starts on.
 
 ## Speed
 - Poppins is self-hosted in `assets/fonts/` (latin + latin-ext, weights 400-700); every page preloads the 4 latin files. Don't add Google Fonts links back.
@@ -40,7 +42,7 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 - Linked from `industries/election-campaigns.html`, each `elections/*.html` page ("By party" block), `areas-we-serve.html` and `sitemap.xml`.
 
 ## What's new page (8 Dec 2026)
-- `whats-new.html` shows the daily Google Business Profile posts, newest first. Built by `python3 tools/gen-whats-new.py` from `tools/whats-new-posts.json` (also updates its `sitemap.xml` date); add a post at the top of the JSON and re-run, don't edit the HTML by hand.
+- `whats-new.html` shows the daily Google Business Profile posts, newest first. Built by `python3 tools/gen-whats-new.py` from `tools/whats-new-posts.json` (also updates its `sitemap.xml` date); add a post at the top of the JSON and re-run, don't edit the HTML by hand. A post's `photo` must be a name from `assets/products/README-file-names.txt` (the script stops otherwise).
 - Linked from every footer ("Explore" → What's new).
 
 ## Flip-through catalogue (23 Dec 2026)

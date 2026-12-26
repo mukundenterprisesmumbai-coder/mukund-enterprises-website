@@ -32,38 +32,71 @@ A = {  # plain real-life photos in assets/header/ (960x640, made by tools/make-h
  "factory-aisle": "Our factory team at work",
  "factory-packing": "Finishing and packing umbrellas",
  "factory-stock": "Shadow umbrella stock room",
- "fedbank": "Fedbank promotional umbrella printed by us",
- "gmmco": "GMMCO CAT promotional umbrella printed by us",
- "rayos": "Rayos promotional umbrella printed by us",
- "arvind": "Arvind Maurizio promotional umbrella printed by us",
+ "fedbank-open": "Open blue umbrella with the Fedbank logo",
+ "gmmco-open": "Yellow and grey garden umbrella with the Gmmco CAT logo",
+ "rayos-open": "Navy and white umbrella with the rayOs logo",
+ "arvind-open": "Navy and white umbrella with the Arvind logo and a wooden handle",
  "garden-plain": "Garden umbrella with stand",
  "gazebo-plain": "Printed gazebo tent",
  "canopy-plain": "Printed promotional canopy tent",
+ # owner's Mukund-100 photos (26 Dec 2026): illustrations, so describe the scene, never "our order" / "our shop"
+ "stall-tea": "Blue and white stall umbrella with a printed logo over a tea cart",
+ "stall-flower-cart": "Yellow stall umbrella over a flower cart on a street",
+ "stall-craft": "Yellow and charcoal stall umbrella over a basket stall",
+ "stall-ice-cream": "Red and ivory umbrella over an ice cream cart on the beach",
+ "stall-books": "Burgundy umbrella shading a bookstall",
+ "stall-ceramics": "Terracotta market umbrella over a pottery stall",
+ "gazebo-white-navy": "White and navy printed gazebo tent on a lawn",
+ "gazebo-blue-walls": "Blue gazebo tent with white side walls and a table",
+ "gazebo-red-water": "Red gazebo with a printed table cover at a water station",
+ "gazebo-white-resort": "Large white gazebo over lounge seating at sunset",
+ "gazebo-poolside": "Cream gazebos with curtains by a pool at night",
+ "gazebo-red-walls": "Red gazebo with side walls and a printed front panel",
+ "canopy-umbrella-display": "Blue printed canopy tent with an umbrella display and a printed table cover",
+ "canopy-green-walls": "Green canopy tent with a printed back wall at a market",
+ "canopy-festival": "Yellow printed canopy tents at a festival ground",
+ "canopy-navy-table": "Navy and white printed canopy with a matching table cover",
+ "canopy-yellow-market": "Yellow printed canopy with a scalloped edge over a pottery market",
+ "canopy-frame-closeup": "Close-up of a printed canopy and its folding frame",
+ "garden-multicolour": "Multicolour promotional garden umbrella with a cross stand",
+ "garden-blue-cafe": "Blue garden umbrella with a printed logo over a cafe table",
+ "garden-cream-stand": "Cream garden umbrella on a cross stand",
+ "garden-sage-courtyard": "Sage green garden umbrellas in a hotel courtyard",
+ "garden-ochre-cafe": "Ochre garden umbrella over a cafe table and cane chairs",
+ "garden-rooftop-night": "Cream garden umbrella on a rooftop terrace at night",
+ "promo-red-white": "Red and white promotional umbrella with a printed logo",
+ "promo-navy-ivory": "Two navy and ivory promotional umbrellas with a printed logo",
+ "promo-printing": "Umbrella fabric with a logo on a screen-printing bench",
+ "promo-yellow-seafront": "Yellow logo umbrella on a rainy Mumbai seafront",
+ "promo-teal-display": "Teal and white promotional umbrellas on a wall display",
+ "promo-golf-green": "Green and white golf umbrella with a printed logo",
 }
 
 SETS = {
- "products":  ["rainbow-beach", "garden-plain", "terrace", "canopy-tents", "fedbank", "rain", "hawker", "lawn"],
- "about":     ["factory-assembly", "factory-stitching", "fedbank", "factory-aisle", "factory-packing", "gmmco", "factory-stock"],
- "faq":       ["umbrella-sky", "gazebo-plain", "beach", "gmmco", "rain-walk", "sea-terrace"],
- "contact":   ["factory-stock", "terrace", "hawker", "rayos", "rain", "factory-assembly"],
- "promo":     ["fedbank", "gmmco", "rayos", "arvind", "rain-walk", "factory-assembly"],
- "gift":      ["gmmco", "rain-walk", "fedbank", "umbrella-street", "arvind", "factory-packing"],
- "garden":    ["garden-plain", "terrace", "lawn", "sea-terrace", "beach", "sunset"],
- "canopy":    ["canopy-tents", "canopy-plain", "gazebo-plain", "lawn", "terrace", "aerial-beach"],
- "stall":     ["hawker", "rayos", "canopy-plain", "umbrella-street", "yellow-beach", "fedbank"],
- "election":  ["canopy-tents", "fedbank", "hawker", "canopy-plain", "rayos", "umbrella-street"],
- "delivery":  ["canopy-tents", "factory-assembly", "canopy-plain", "fedbank", "factory-stock", "hawker"],
- "banks":     ["fedbank", "gmmco", "rain", "rain-walk", "arvind", "umbrella-street"],
+ "products":  ["rainbow-beach", "garden-plain", "terrace", "canopy-tents", "fedbank-open", "rain", "hawker", "lawn"],
+ "about":     ["factory-assembly", "factory-stitching", "fedbank-open", "factory-aisle", "factory-packing", "gmmco-open", "factory-stock"],
+ "faq":       ["umbrella-sky", "gazebo-plain", "beach", "gmmco-open", "rain-walk", "sea-terrace"],
+ "contact":   ["factory-stock", "terrace", "hawker", "rayos-open", "rain", "factory-assembly"],
+ # promo / garden / canopy / gazebo / stall: owner's Mukund-100 photos (26 Dec 2026); the client designs stay in each page's Recent orders gallery
+ "promo":     ["promo-red-white", "promo-navy-ivory", "promo-printing", "promo-yellow-seafront", "promo-teal-display", "promo-golf-green"],
+ "gift":      ["gmmco-open", "rain-walk", "fedbank-open", "umbrella-street", "arvind-open", "factory-packing"],
+ "garden":    ["garden-multicolour", "garden-blue-cafe", "garden-cream-stand", "garden-sage-courtyard", "garden-ochre-cafe", "garden-rooftop-night"],
+ "canopy":    ["canopy-umbrella-display", "canopy-green-walls", "canopy-festival", "canopy-navy-table", "canopy-yellow-market", "canopy-frame-closeup"],
+ "gazebo":    ["gazebo-white-navy", "gazebo-blue-walls", "gazebo-red-water", "gazebo-white-resort", "gazebo-poolside", "gazebo-red-walls"],
+ "stall":     ["stall-tea", "stall-flower-cart", "stall-craft", "stall-ice-cream", "stall-books", "stall-ceramics"],
+ "election":  ["canopy-tents", "fedbank-open", "hawker", "canopy-plain", "rayos-open", "umbrella-street"],
+ "delivery":  ["canopy-tents", "factory-assembly", "canopy-plain", "fedbank-open", "factory-stock", "hawker"],
+ "banks":     ["fedbank-open", "gmmco-open", "rain", "rain-walk", "arvind-open", "umbrella-street"],
  "hotels":    ["terrace", "sea-terrace", "lawn", "beach", "sunset", "garden-plain"],
- "fmcg":      ["hawker", "rayos", "canopy-tents", "canopy-plain", "yellow-beach", "umbrella-street"],
- "realty":    ["lawn", "terrace", "gazebo-plain", "fedbank", "sea-terrace", "canopy-tents"],
- "agri":      ["hawker", "arvind", "canopy-tents", "canopy-plain", "factory-assembly", "umbrella-sky"],
+ "fmcg":      ["hawker", "rayos-open", "canopy-tents", "canopy-plain", "yellow-beach", "umbrella-street"],
+ "realty":    ["lawn", "terrace", "gazebo-plain", "fedbank-open", "sea-terrace", "canopy-tents"],
+ "agri":      ["hawker", "arvind-open", "canopy-tents", "canopy-plain", "factory-assembly", "umbrella-sky"],
  "events":    ["canopy-tents", "canopy-plain", "gazebo-plain", "lawn", "aerial-beach", "terrace"],
- "bulk":      ["factory-assembly", "factory-stock", "factory-stitching", "fedbank", "gmmco", "factory-packing"],
+ "bulk":      ["factory-assembly", "factory-stock", "factory-stitching", "fedbank-open", "gmmco-open", "factory-packing"],
  "monsoon":   ["rain", "rain-walk", "umbrella-street", "umbrella-sky", "factory-stitching", "factory-stock"],
- "branding":  ["fedbank", "gmmco", "rayos", "arvind", "factory-assembly", "umbrella-street"],
+ "branding":  ["fedbank-open", "gmmco-open", "rayos-open", "arvind-open", "factory-assembly", "umbrella-street"],
  "wholesale": ["factory-stock", "rain-walk", "factory-assembly", "umbrella-street", "rain", "factory-packing"],
- "mix":       ["rainbow-beach", "terrace", "canopy-tents", "rain", "fedbank", "lawn"],
+ "mix":       ["rainbow-beach", "terrace", "canopy-tents", "rain", "fedbank-open", "lawn"],
 }
 
 def page_set(rel):
@@ -80,8 +113,8 @@ def page_set(rel):
         "corporate-gift-umbrellas.html": "gift",
         "promotional-garden-umbrellas.html": "garden",
         "canopy-tent-printing.html": "canopy",
-        "gazebo-tents.html": "canopy",
-        "gazebo-tent-colours.html": "canopy",
+        "gazebo-tents.html": "gazebo",
+        "gazebo-tent-colours.html": "gazebo",
         "big-umbrella-for-stall.html": "stall",
         "industries/banks-nbfc-insurance.html": "banks",
         "industries/hotels-resorts-cafes.html": "hotels",
@@ -99,10 +132,22 @@ def page_set(rel):
         "umbrella-manufacturers-mumbai.html": "wholesale",
     }.get(rel)
 
+# the photo a page starts on (it loads first); other pages start on a different photo
+# of their set so neighbouring pages don't look the same
+FIRST = {
+    "big-umbrella-for-stall.html": "stall-tea",
+    "gazebo-tents.html": "gazebo-white-navy",
+    "gazebo-tent-colours.html": "gazebo-blue-walls",
+    "canopy-tent-printing.html": "canopy-umbrella-display",
+    "promotional-garden-umbrellas.html": "garden-multicolour",
+    "promotional-umbrellas.html": "promo-red-white",
+    "guides/canopy-tent-vs-gazebo.html": "canopy-navy-table",
+    "guides/garden-umbrella-buying-guide.html": "garden-cream-stand",
+}
+
 def gallery(rel, keys):
     up = "../" * rel.count("/")
-    # start each page on a different photo so neighbouring pages don't look the same
-    k = zlib.crc32(rel.encode()) % len(keys)
+    k = keys.index(FIRST[rel]) if rel in FIRST else zlib.crc32(rel.encode()) % len(keys)
     keys = keys[k:] + keys[:k]
     rows = []
     for i, key in enumerate(keys):

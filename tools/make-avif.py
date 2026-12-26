@@ -13,8 +13,8 @@ def save_avif(im, path, quality, compare_to):
     buf = io.BytesIO()
     im.save(buf, 'AVIF', quality=quality, speed=4)
     if len(buf.getvalue()) > 0.92 * os.path.getsize(compare_to):
-        if os.path.exists(path): os.remove(path)
-        return False
+        # don't delete an existing copy: some AVIFs were tuned by hand (assets/factory/*-v2) and pages link them
+        return 'kept' if os.path.exists(path) else False
     open(path, 'wb').write(buf.getvalue())
     return True
 
@@ -22,8 +22,9 @@ for folder in ('products', 'branding', 'factory'):
     for jpg in sorted(glob.glob(f'assets/{folder}/*.jpg')):
         base = jpg[:-4]
         im = Image.open(jpg).convert('RGB')
-        if not save_avif(im, base + '.avif', 72, jpg):
-            print('kept JPG only:', jpg); continue
+        r = save_avif(im, base + '.avif', 72, jpg)
+        if r is not True:
+            print('kept existing AVIF:' if r else 'kept JPG only:', jpg); continue
         if im.width > 600:
             small = im.resize((480, round(im.height * 480 / im.width)), Image.LANCZOS)
             save_avif(small, base + '-480.avif', 72, base + '.avif')
