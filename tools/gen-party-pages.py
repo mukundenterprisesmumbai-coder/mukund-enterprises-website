@@ -100,7 +100,7 @@ PRODUCTS = [
     ("promotional-umbrellas.html", "Printed umbrellas", "For karyakartas, volunteers and rallies · from ₹269 · min. 300 pcs"),
     ("canopy-tent-printing.html", "Printed canopy tents", "Booths, nukkad sabhas, help desks · from ₹4,950 · from 1 pc"),
     ("gazebo-tents.html", "Gazebo tents", "Party offices and campaign desks · from ₹5,220"),
-    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹584 (6 ft) · min. 12 pcs"),
+    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹1,000 (6 ft) · min. 12 pcs"),
 ]
 PRICE_NOTE = "Starting prices incl. GST (5% on umbrellas, 18% on canopies and gazebos), delivery extra. Final price depends on quantity and printing."
 DISCLAIMER = "Mukund Enterprises is an independent manufacturer and is not affiliated with or endorsed by any political party. Party names are used only to describe the printing we do for party units and candidates, who supply their own approved artwork."
