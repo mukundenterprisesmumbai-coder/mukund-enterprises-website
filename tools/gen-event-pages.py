@@ -66,7 +66,7 @@ MUMBAI_AREAS = [("mumbai", "Mumbai"), ("thane", "Thane"), ("navi-mumbai", "Navi 
 
 COMMON_FAQ = [
     ("What is the minimum order?",
-     "Gazebos, canopy tents and promotional tables can be ordered from 1 piece. The single-piece price is different from the wholesale price for several pieces."),
+     "Gazebos and canopy tents can be ordered from 1 piece, and promotional tables from 144 pieces plain or 300 with your logo. The single-piece price is different from the wholesale price for several pieces."),
     ("How quickly can you deliver printed gazebos?",
      "Within 2 days of mock-up approval and advance payment in Mumbai, Thane, Navi Mumbai, Kalyan-Dombivli, Bhiwandi, Vasai-Virar, Panvel, Pune, Nashik, Lonavala, Alibaug and South Gujarat, for standard sizes and regular quantities. Ready stock is dispatched in 24–48 hours. For large bulk orders we confirm the date in the quote."),
     ("What are the payment terms?",
