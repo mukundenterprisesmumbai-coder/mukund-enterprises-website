@@ -48,3 +48,9 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 ## Flip-through catalogue (23 Dec 2026)
 - `catalogue.html` shows the catalogue PDF as a page-turning flipbook (StPageFlip, MIT, self-hosted as `assets/js/page-flip-2.0.7.js`). Built by `python3 tools/gen-catalogue-flipbook.py` (needs PyMuPDF): it renders each PDF page to `assets/catalogue/page-NN.webp` (1600 px) and `-800.webp`. When the PDF changes, update `PAGE_TITLES` there and re-run; give the images new names if pages change (30-day photo cache).
 - The "Flip through our catalogue" buttons (Home, Products, Promotional umbrellas, the two lead pages) and the footer "Explore" link open it; the PDF download is on that page. GA event: catalogue_flip.
+
+## Election region pages (26 Dec 2026)
+- `elections/<region>.html` (17 region pages: 5 UP, 3 Punjab, 2 Uttarakhand, 3 Himachal, 4 Gujarat) plus `elections/goa.html` and `elections/manipur.html` are built by `python3 tools/gen-election-regions.py`. Edit `STATES` / `NEW_STATES` there and re-run; don't edit those pages by hand.
+- The script also rewrites, inside the six older state pages, the block between `<!-- regions:start -->` and `<!-- regions:end -->`, the district list in their Service schema and their "Other elections" links, and adds the pages to `sitemap.xml`. It runs `tools/add-hero-galleries.py` at the end.
+- Every district of each state is listed once, grouped by official division. Transit times repeat the FAQ (24–48 h dispatch; 4–5 / 5–6 / 6–7 / 7–8 days). Poll months are expected windows; update them when the Election Commission announces dates.
+- After changing election lists, also re-run `tools/gen-party-pages.py` (its `ELECTIONS` dict includes Goa and Manipur).
