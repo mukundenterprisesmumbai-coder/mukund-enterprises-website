@@ -334,8 +334,8 @@ def products_table():
             '<tr><th><a href="../products/pop-up-canopy-10x10.html">10x10 ft pop-up canopy</a></th><td>Booths, nukkad sabhas, roadshows · from ₹4,950 · from 1 pc</td></tr>'
             '<tr><th><a href="../products/canopy-tent-with-side-walls.html">Canopy tent with side walls</a></th><td>Booths in wind, rain or cold · from 1 pc</td></tr>'
             '<tr><th><a href="../gazebo-tents.html">Gazebo tents</a></th><td>Campaign offices and help desks · from ₹5,220</td></tr>'
-            '<tr><th><a href="../products/promotional-advertising-table.html">Printed promo table</a></th><td>Voter help desks and booth tables · from ₹2,961 · from 1 pc</td></tr>'
-            '<tr><th><a href="../products/vendor-umbrella.html">Big stall umbrella</a></th><td>Shade over a booth table · from ₹1,799 · from 1 pc</td></tr>'
+            '<tr><th><a href="../products/promotional-advertising-table.html">Printed promo table</a></th><td>Voter help desks and booth tables · from ₹2,961 · min. 144 plain / 300 printed</td></tr>'
+            '<tr><th><a href="../products/vendor-umbrella.html">Big stall umbrella</a></th><td>Shade over a booth table · from ₹1,799 · min. 144 plain / 300 printed</td></tr>'
             '</table>'
             '<p style="margin-top:12px"><small>Starting prices incl. GST (5% on umbrellas, 18% on canopies, gazebos, tables and stands), delivery extra. Final price depends on quantity and printing.</small></p>')
 
@@ -393,7 +393,7 @@ def common_faqs(place, script):
     return [
         ("Can you print the party symbol, colours and candidate name?",
          f"Yes. We print party colours, the election symbol, the candidate's photo and name, or a slogan in {script}, from the artwork you send. You get a PDF mock-up to approve before printing. Screen printing suits up to 3 colours; digital printing handles photos and any number of colours."),
-        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents, gazebos and promo tables: from 1 piece."),
+        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 300 pieces. Canopy tents and gazebos: from 1 piece. Promo tables: 144 pieces plain or 300 with your logo."),
         ("Can the umbrellas be given out to voters?",
          "Gifts to voters are not allowed while the model code of conduct is in force. During the election, use them for party workers, booths and rallies."),
         ("Do you give a GST invoice for the election expense account?",

@@ -102,7 +102,7 @@ PRODUCTS = [
     ("promotional-umbrellas.html", "Printed umbrellas", "For karyakartas, volunteers and rallies · from ₹269 · min. 300 pcs"),
     ("canopy-tent-printing.html", "Printed canopy tents", "Booths, nukkad sabhas, help desks · from ₹4,950 · from 1 pc"),
     ("gazebo-tents.html", "Gazebo tents", "Party offices and campaign desks · from ₹5,220"),
-    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹1,000 (6 ft) · min. 12 pcs"),
+    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹1,000 (6 ft) · min. 144 plain / 300 printed"),
 ]
 PRICE_NOTE = "Starting prices incl. GST (5% on umbrellas, 18% on canopies and gazebos), delivery extra. Final price depends on quantity and printing."
 DISCLAIMER = "Mukund Enterprises is an independent manufacturer and is not affiliated with or endorsed by any political party. Party names are used only to describe the printing we do for party units and candidates, who supply their own approved artwork."
@@ -180,7 +180,7 @@ def party_page(d):
          f"Yes. We print the {d['symbol']} symbol{(', ' + d['colours']) if d['colours'] else ' and party colours'}, the candidate's name and photo, or a slogan, and send a PDF mock-up for approval before printing. Screen printing suits up to 3 colours; digital printing handles photos and any number of colours."),
         ("Who can order party-printed umbrellas?",
          "Party units, candidates and their campaign agencies. Please send the artwork approved by your party office; we print it for you but don't supply party artwork or sell symbol-printed stock to the public."),
-        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents and gazebos: from 1 piece."),
+        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 300 pieces. Canopy tents and gazebos: from 1 piece."),
         ("Can the umbrellas be given out to voters?",
          "Gifts to voters are not allowed while the model code of conduct is in force. During an election, use them for party workers, booths and rallies. Outside election periods, party units often order umbrellas for monsoon drives and public events."),
         ("Do you give a GST invoice for the election expense account?",
@@ -279,7 +279,7 @@ def hub_page():
         ("Are you a manufacturer of political party umbrellas?", "Yes. We stitch and print party umbrellas in our own factory in Bhiwandi, near Mumbai, with a booking office in Kalbadevi. During the season the factory runs round the clock, so large campaign orders are made in-house without waiting for an outside printer."),
         ("Which parties do you print umbrellas for?", "Any registered party, independent candidates and their campaign agencies. Regular orders come from BJP, Congress, AAP, Samajwadi Party, BSP, Shiv Sena, NCP, MNS, TMC, DMK, AIADMK and Akali Dal units."),
         ("Who can order party-printed umbrellas?", "Party units, candidates and their campaign agencies. Please send the artwork approved by your party office; we print it for you but don't supply party artwork or sell symbol-printed stock to the public."),
-        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents and gazebos: from 1 piece."),
+        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 300 pieces. Canopy tents and gazebos: from 1 piece."),
         ("How long does printing take?", 'Within 2 days of mock-up approval for standard sizes in the Mumbai region (see <a href="2-day-delivery.html">2-day printed delivery</a>). For other states, add transport time; the date is confirmed in the quote. Book early before polling, when many candidates order in the same weeks.'),
         ("Can the umbrellas be given out to voters?", "Gifts to voters are not allowed while the model code of conduct is in force. During an election, use them for party workers, booths and rallies."),
         ("Do you give a GST invoice?", "Yes, with every order (GSTIN 27AGCPJ9001C1ZX), for the candidate's election expenditure records."),
