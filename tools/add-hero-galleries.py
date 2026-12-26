@@ -73,10 +73,10 @@ A = {  # plain real-life photos in assets/header/ (960x640, made by tools/make-h
 }
 
 SETS = {
- "products":  ["rainbow-beach", "garden-plain", "terrace", "canopy-tents", "fedbank-open", "rain", "hawker", "lawn"],
+ "products":  ["rainbow-beach", "garden-plain", "terrace", "canopy-festival", "fedbank-open", "rain", "stall-tea", "lawn"],
  "about":     ["factory-assembly", "factory-stitching", "fedbank-open", "factory-aisle", "factory-packing", "gmmco-open", "factory-stock"],
  "faq":       ["umbrella-sky", "gazebo-plain", "beach", "gmmco-open", "rain-walk", "sea-terrace"],
- "contact":   ["factory-stock", "terrace", "hawker", "rayos-open", "rain", "factory-assembly"],
+ "contact":   ["factory-stock", "terrace", "stall-tea", "rayos-open", "rain", "factory-assembly"],
  # promo / garden / canopy / gazebo / stall: owner's Mukund-100 photos (26 Dec 2026); the client designs stay in each page's Recent orders gallery
  "promo":     ["promo-red-white", "promo-navy-ivory", "promo-printing", "promo-yellow-seafront", "promo-teal-display", "promo-golf-green"],
  "gift":      ["gmmco-open", "rain-walk", "fedbank-open", "umbrella-street", "arvind-open", "factory-packing"],
@@ -84,19 +84,19 @@ SETS = {
  "canopy":    ["canopy-umbrella-display", "canopy-green-walls", "canopy-festival", "canopy-navy-table", "canopy-yellow-market", "canopy-frame-closeup"],
  "gazebo":    ["gazebo-white-navy", "gazebo-blue-walls", "gazebo-red-water", "gazebo-white-resort", "gazebo-poolside", "gazebo-red-walls"],
  "stall":     ["stall-tea", "stall-flower-cart", "stall-craft", "stall-ice-cream", "stall-books", "stall-ceramics"],
- "election":  ["canopy-tents", "fedbank-open", "hawker", "canopy-plain", "rayos-open", "umbrella-street"],
- "delivery":  ["canopy-tents", "factory-assembly", "canopy-plain", "fedbank-open", "factory-stock", "hawker"],
+ "election":  ["canopy-festival", "fedbank-open", "stall-tea", "canopy-plain", "rayos-open", "umbrella-street"],
+ "delivery":  ["canopy-festival", "factory-assembly", "canopy-plain", "fedbank-open", "factory-stock", "stall-tea"],
  "banks":     ["fedbank-open", "gmmco-open", "rain", "rain-walk", "arvind-open", "umbrella-street"],
  "hotels":    ["terrace", "sea-terrace", "lawn", "beach", "sunset", "garden-plain"],
- "fmcg":      ["hawker", "rayos-open", "canopy-tents", "canopy-plain", "yellow-beach", "umbrella-street"],
- "realty":    ["lawn", "terrace", "gazebo-plain", "fedbank-open", "sea-terrace", "canopy-tents"],
- "agri":      ["hawker", "arvind-open", "canopy-tents", "canopy-plain", "factory-assembly", "umbrella-sky"],
- "events":    ["canopy-tents", "canopy-plain", "gazebo-plain", "lawn", "aerial-beach", "terrace"],
+ "fmcg":      ["stall-tea", "rayos-open", "canopy-festival", "canopy-plain", "yellow-beach", "umbrella-street"],
+ "realty":    ["lawn", "terrace", "gazebo-plain", "fedbank-open", "sea-terrace", "canopy-festival"],
+ "agri":      ["stall-tea", "arvind-open", "canopy-festival", "canopy-plain", "factory-assembly", "umbrella-sky"],
+ "events":    ["canopy-festival", "canopy-plain", "gazebo-plain", "lawn", "aerial-beach", "terrace"],
  "bulk":      ["factory-assembly", "factory-stock", "factory-stitching", "fedbank-open", "gmmco-open", "factory-packing"],
  "monsoon":   ["rain", "rain-walk", "umbrella-street", "umbrella-sky", "factory-stitching", "factory-stock"],
  "branding":  ["fedbank-open", "gmmco-open", "rayos-open", "arvind-open", "factory-assembly", "umbrella-street"],
  "wholesale": ["factory-stock", "rain-walk", "factory-assembly", "umbrella-street", "rain", "factory-packing"],
- "mix":       ["rainbow-beach", "terrace", "canopy-tents", "rain", "fedbank-open", "lawn"],
+ "mix":       ["rainbow-beach", "terrace", "canopy-festival", "rain", "fedbank-open", "lawn"],
 }
 
 def page_set(rel):
