@@ -23,6 +23,8 @@ ELECTIONS = {
     "tamil-nadu": ("Tamil Nadu", "Urban local bodies, expected early 2027"),
     "gujarat": ("Gujarat", "Assembly, expected Dec 2027"),
     "himachal-pradesh": ("Himachal Pradesh", "Assembly, expected Nov 2027"),
+    "goa": ("Goa", "Assembly, expected Feb 2027"),
+    "manipur": ("Manipur", "Assembly, expected Mar 2027"),
 }
 MUMBAI_HUBS = [("mumbai", "Mumbai"), ("thane", "Thane"), ("navi-mumbai", "Navi Mumbai"),
                ("kalyan-dombivli", "Kalyan &amp; Dombivli"), ("pune", "Pune"), ("nashik", "Nashik")]
@@ -36,17 +38,17 @@ HI = "पार्टी के रंग और चुनाव चिह्न
 PARTIES = [
     dict(slug="bjp", short="BJP", full="Bharatiya Janata Party (BJP)", local="भाजपा छाता",
          symbol="lotus (kamal)", colours="saffron and green",
-         active="every state", elections=["uttar-pradesh", "uttarakhand", "gujarat", "himachal-pradesh", "punjab"], mh=True,
+         active="every state", elections=["uttar-pradesh", "uttarakhand", "gujarat", "himachal-pradesh", "punjab", "goa", "manipur"], mh=True,
          para="BJP units are among the biggest bulk buyers of campaign umbrellas: mandal and booth committees order saffron-and-green umbrellas for karyakartas, and candidates order lotus-printed canopy tents for booth tables and nukkad sabhas. With assembly polls due in Uttar Pradesh, Uttarakhand, Punjab, Gujarat and Himachal Pradesh in 2027, orders for the same weeks pile up, so district units that book early get their dates.",
          line=("hi", "भाजपा के केसरिया-हरे रंग और कमल चिह्न वाले छाते, कैनोपी और गज़ेबो – थोक में, हर ज़िले में डिलीवरी।")),
     dict(slug="congress", short="Congress", full="Indian National Congress (INC)", local="कांग्रेस छाता",
          symbol="hand (haath / panja)", colours="the tricolour: saffron, white and green",
-         active="every state", elections=["punjab", "uttar-pradesh", "uttarakhand", "himachal-pradesh", "gujarat"], mh=True,
+         active="every state", elections=["punjab", "uttar-pradesh", "uttarakhand", "himachal-pradesh", "gujarat", "goa", "manipur"], mh=True,
          para="Congress committees usually want the tricolour in the right order on the panels, with the hand symbol and the candidate's photo on one or two panels. A 3-colour screen print keeps the cost low on large runs; digital printing is better when the candidate's photo goes on the umbrella. Punjab, Himachal Pradesh, Uttarakhand, Uttar Pradesh and Gujarat all vote in 2027.",
          line=("hi", "कांग्रेस के तिरंगे और हाथ (पंजा) चिह्न वाले छाते और कैनोपी – थोक में, पूरे भारत में डिलीवरी।")),
     dict(slug="aap", short="AAP", full="Aam Aadmi Party (AAP)", local="आम आदमी पार्टी छाता",
          symbol="broom (jhadu)", colours=None,
-         active="Punjab, Delhi, Gujarat and Goa", elections=["punjab", "gujarat", "uttarakhand"], mh=False,
+         active="Punjab, Delhi, Gujarat and Goa", elections=["punjab", "gujarat", "uttarakhand", "goa"], mh=False,
          para="AAP campaigns lean on volunteers going door to door, so the usual order is a large run of plain-colour umbrellas with the broom symbol and a one-line message, plus a few canopy tents for help desks. Punjab votes in early 2027 and Gujarat later in 2027; Goa, also expected in early 2027, is served from our Mumbai base.",
          line=("pa", "ਪਾਰਟੀ ਦੇ ਰੰਗ ਅਤੇ ਚੋਣ ਨਿਸ਼ਾਨ ਵਾਲੀਆਂ ਛਤਰੀਆਂ ਅਤੇ ਕੈਨੋਪੀ – ਥੋਕ ਵਿੱਚ, ਪੂਰੇ ਪੰਜਾਬ ਵਿੱਚ ਡਿਲੀਵਰੀ।")),
     dict(slug="samajwadi-party", short="Samajwadi Party", full="Samajwadi Party (SP)", local="समाजवादी पार्टी छाता",
@@ -100,7 +102,7 @@ PRODUCTS = [
     ("promotional-umbrellas.html", "Printed umbrellas", "For karyakartas, volunteers and rallies · from ₹269 · min. 300 pcs"),
     ("canopy-tent-printing.html", "Printed canopy tents", "Booths, nukkad sabhas, help desks · from ₹4,950 · from 1 pc"),
     ("gazebo-tents.html", "Gazebo tents", "Party offices and campaign desks · from ₹5,220"),
-    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹1,000 (6 ft) · min. 12 pcs"),
+    ("promotional-garden-umbrellas.html", "Garden umbrellas", "Party office seating · from ₹1,000 (6 ft) · min. 144 plain / 300 printed"),
 ]
 PRICE_NOTE = "Starting prices incl. GST (5% on umbrellas, 18% on canopies and gazebos), delivery extra. Final price depends on quantity and printing."
 DISCLAIMER = "Mukund Enterprises is an independent manufacturer and is not affiliated with or endorsed by any political party. Party names are used only to describe the printing we do for party units and candidates, who supply their own approved artwork."
@@ -178,7 +180,7 @@ def party_page(d):
          f"Yes. We print the {d['symbol']} symbol{(', ' + d['colours']) if d['colours'] else ' and party colours'}, the candidate's name and photo, or a slogan, and send a PDF mock-up for approval before printing. Screen printing suits up to 3 colours; digital printing handles photos and any number of colours."),
         ("Who can order party-printed umbrellas?",
          "Party units, candidates and their campaign agencies. Please send the artwork approved by your party office; we print it for you but don't supply party artwork or sell symbol-printed stock to the public."),
-        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents and gazebos: from 1 piece."),
+        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 300 pieces. Canopy tents and gazebos: from 1 piece."),
         ("Can the umbrellas be given out to voters?",
          "Gifts to voters are not allowed while the model code of conduct is in force. During an election, use them for party workers, booths and rallies. Outside election periods, party units often order umbrellas for monsoon drives and public events."),
         ("Do you give a GST invoice for the election expense account?",
@@ -277,7 +279,7 @@ def hub_page():
         ("Are you a manufacturer of political party umbrellas?", "Yes. We stitch and print party umbrellas in our own factory in Bhiwandi, near Mumbai, with a booking office in Kalbadevi. During the season the factory runs round the clock, so large campaign orders are made in-house without waiting for an outside printer."),
         ("Which parties do you print umbrellas for?", "Any registered party, independent candidates and their campaign agencies. Regular orders come from BJP, Congress, AAP, Samajwadi Party, BSP, Shiv Sena, NCP, MNS, TMC, DMK, AIADMK and Akali Dal units."),
         ("Who can order party-printed umbrellas?", "Party units, candidates and their campaign agencies. Please send the artwork approved by your party office; we print it for you but don't supply party artwork or sell symbol-printed stock to the public."),
-        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 12 pieces. Canopy tents and gazebos: from 1 piece."),
+        ("What is the minimum order?", "Printed umbrellas: 300 pieces. Printed garden umbrellas: 300 pieces. Canopy tents and gazebos: from 1 piece."),
         ("How long does printing take?", 'Within 2 days of mock-up approval for standard sizes in the Mumbai region (see <a href="2-day-delivery.html">2-day printed delivery</a>). For other states, add transport time; the date is confirmed in the quote. Book early before polling, when many candidates order in the same weeks.'),
         ("Can the umbrellas be given out to voters?", "Gifts to voters are not allowed while the model code of conduct is in force. During an election, use them for party workers, booths and rallies."),
         ("Do you give a GST invoice?", "Yes, with every order (GSTIN 27AGCPJ9001C1ZX), for the candidate's election expenditure records."),
