@@ -13,7 +13,7 @@ PRICES = [
     ("Printed 10x10 ft pop-up canopy", "from ₹4,950 · from 1 pc", "../products/pop-up-canopy-10x10.html"),
     ("Printed gazebo tent", "from ₹5,220 · from 1 pc", "../products/gazebo-tent.html"),
     ("Big umbrella for stall &amp; shop", "from ₹1,799 · from 1 pc", "../products/vendor-umbrella.html"),
-    ("Logo-printed garden umbrella", "from ₹584 (6 ft) · min. 12 pcs", "../products/garden-umbrella-with-stand.html"),
+    ("Logo-printed garden umbrella", "from ₹1,000 (6 ft) · min. 12 pcs", "../products/garden-umbrella-with-stand.html"),
     ("Logo-printed umbrellas", "from ₹269 · min. 300 pcs", "../promotional-umbrellas.html"),
     ("Printed promotional table", "from ₹2,961 · from 1 pc", "../products/promotional-advertising-table.html"),
 ]
