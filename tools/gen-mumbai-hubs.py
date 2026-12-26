@@ -12,10 +12,10 @@ PH = "+91 91378 78456"
 PRICES = [
     ("Printed 10x10 ft pop-up canopy", "from ₹4,950 · from 1 pc", "../products/pop-up-canopy-10x10.html"),
     ("Printed gazebo tent", "from ₹5,220 · from 1 pc", "../products/gazebo-tent.html"),
-    ("Big umbrella for stall &amp; shop", "from ₹1,799 · from 1 pc", "../products/vendor-umbrella.html"),
-    ("Logo-printed garden umbrella", "from ₹1,000 (6 ft) · min. 12 pcs", "../products/garden-umbrella-with-stand.html"),
+    ("Big umbrella for stall &amp; shop", "from ₹1,799 · min. 144 plain / 300 printed", "../products/vendor-umbrella.html"),
+    ("Logo-printed garden umbrella", "from ₹1,000 (6 ft) · min. 144 plain / 300 printed", "../products/garden-umbrella-with-stand.html"),
     ("Logo-printed umbrellas", "from ₹269 · min. 300 pcs", "../promotional-umbrellas.html"),
-    ("Printed promotional table", "from ₹2,961 · from 1 pc", "../products/promotional-advertising-table.html"),
+    ("Printed promotional table", "from ₹2,961 · min. 144 plain / 300 printed", "../products/promotional-advertising-table.html"),
 ]
 
 HUBS = [
@@ -107,7 +107,7 @@ HUBS = [
   why="This area is growing fast and is short of local canopy printers. We print in-house and deliver by road, so Vasai-Virar and Palghar buyers get the same 2-day turnaround as Mumbai.",
   occasions="Resort season (October to May), builder launches, Christmas and church feasts in Vasai, Ganeshotsav and the monsoon season.",
   pickup="Collect from our Bhiwandi factory outlet (by appointment).",
-  faq_extra=("Do you supply beach umbrellas for resorts in Palghar?", "Yes. Large beach and garden umbrellas, printed with your resort's name, delivered to Arnala, Kelva and Dahanu. Garden umbrellas start at 12 pieces for printing."),
+  faq_extra=("Do you supply beach umbrellas for resorts in Palghar?", "Yes. Large beach and garden umbrellas, printed with your resort's name, delivered to Arnala, Kelva and Dahanu. Printed garden umbrellas start at 300 pieces."),
  ),
  dict(slug="panvel", name="Panvel &amp; Raigad", short="Panvel",
   title="Printed Canopy &amp; Umbrellas Panvel, Raigad – 2-Day Delivery",
@@ -167,7 +167,7 @@ HUBS = [
   why="Resorts often need replacements just before a long weekend or wedding. With in-house printing, we can brand and deliver new garden umbrellas or a gazebo in 2 days.",
   occasions="Weekend and holiday season (October to May), weddings, corporate offsites, and pre-monsoon replacement.",
   pickup="Delivery by road to your resort, villa or venue.",
-  faq_extra=("Can garden umbrellas be printed with our resort's name?", "Yes. Our 6, 7 and 8 ft garden umbrellas can be printed with your resort's name or logo from 12 pieces, and come with a stand if you need one."),
+  faq_extra=("Can garden umbrellas be printed with our resort's name?", "Yes. Our 6, 7 and 8 ft garden umbrellas can be printed with your resort's name or logo from 300 pieces, and come with a stand if you need one."),
  ),
  dict(slug="surat-vapi", name="Surat, Vapi &amp; South Gujarat", short="Surat-Vapi",
   title="Printed Canopy &amp; Umbrellas Surat, Vapi – 2-Day Delivery",
@@ -192,7 +192,7 @@ def faq_list(h):
          f"Yes. For standard sizes and regular quantities, your printed canopy, gazebo or umbrella reaches {h['short']} within 2 days of mock-up approval and advance payment. For large bulk orders we confirm the date in the quote."),
         h["faq_extra"],
         ("What is the minimum order?",
-         "Canopy tents, gazebos, stall umbrellas and promotional tables: from 1 piece. Printed garden umbrellas: 12 pieces. Logo-printed umbrellas: 300 pieces."),
+         "Canopy tents and gazebos: from 1 piece. Stall umbrellas, garden umbrellas and promotional tables: 144 pieces plain or 300 with your logo. Logo-printed umbrellas: 300 pieces."),
         ("How do I get a price?",
          f"WhatsApp {PH} with the product, quantity, your {h['short']} location, the event date and your logo. We usually reply within 15 minutes."),
     ]
@@ -273,7 +273,7 @@ def page(h):
 <section class="alt">
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">What we make</p><h2>Products for <em>{h['name']}</em></h2></div>
-    <div class="grid g5"><a class="card" href="../canopy-tent-printing.html"><p class="label">2-day delivery</p><h3>Printed canopy tents</h3><p>6x6 to 10x20 ft · from 1 piece</p></a><a class="card" href="../gazebo-tents.html"><p class="label">2-day delivery</p><h3>Gazebo tents</h3><p>Pop-up gazebos · from 1 piece</p></a><a class="card" href="../products/vendor-umbrella.html"><p class="label">2-day delivery</p><h3>Big stall umbrellas</h3><p>For shops and stalls · from 1 piece</p></a><a class="card" href="../promotional-garden-umbrellas.html"><p class="label">2-day delivery</p><h3>Promotional garden umbrellas</h3><p>6, 7 &amp; 8 ft · from 12 pieces</p></a><a class="card" href="../promotional-umbrellas.html"><p class="label">Bulk</p><h3>Promotional umbrellas</h3><p>Logo printed · from 300 pieces</p></a></div>
+    <div class="grid g5"><a class="card" href="../canopy-tent-printing.html"><p class="label">2-day delivery</p><h3>Printed canopy tents</h3><p>6x6 to 10x20 ft · from 1 piece</p></a><a class="card" href="../gazebo-tents.html"><p class="label">2-day delivery</p><h3>Gazebo tents</h3><p>Pop-up gazebos · from 1 piece</p></a><a class="card" href="../products/vendor-umbrella.html"><p class="label">2-day delivery</p><h3>Big stall umbrellas</h3><p>For shops and stalls · 144 plain / 300 printed</p></a><a class="card" href="../promotional-garden-umbrellas.html"><p class="label">2-day delivery</p><h3>Promotional garden umbrellas</h3><p>6, 7 &amp; 8 ft · 144 plain / 300 printed</p></a><a class="card" href="../promotional-umbrellas.html"><p class="label">Bulk</p><h3>Promotional umbrellas</h3><p>Logo printed · from 300 pieces</p></a></div>
   </div>
 </section>
 <section>
