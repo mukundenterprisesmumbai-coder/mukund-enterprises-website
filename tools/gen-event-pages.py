@@ -80,8 +80,8 @@ COMMON_FAQ = [
 PAGES = [
  dict(
   slug="ganeshotsav-mandal-gazebos", name="Ganeshotsav Mandals", short="Ganeshotsav mandals",
-  title="Gazebos &amp; Canopies for Ganpati Mandals – Ganeshotsav 2027, Mumbai",
-  desc="Printed gazebos and canopy tents for Ganeshotsav mandals: prasad, donation and shoe counters, darshan queue shelter and sponsor stalls. From 1 piece, made in Bhiwandi.",
+  title="Gazebos for Ganpati Mandals – Ganeshotsav 2027, Mumbai",
+  desc="Printed gazebos and canopy tents for Ganeshotsav mandals: prasad and donation counters, darshan queue shelter, sponsor stalls. From 1 piece.",
   eyebrow="Ganeshotsav 2027 · Ganesh Chaturthi Saturday 4 September",
   h1="Gazebos &amp; Canopies for <em>Ganpati Mandals</em>",
   lead="Covered counters, queue shelter and sponsor stalls for your mandal's ten days, printed with the mandal's name and your sponsors' logos. Made in our own Bhiwandi factory and delivered across Mumbai, Thane and Navi Mumbai.",
@@ -115,8 +115,8 @@ PAGES = [
  ),
  dict(
   slug="navratri-garba-durga-puja-canopies", name="Navratri, Garba &amp; Durga Puja", short="Navratri, garba and Durga Puja",
-  title="Canopy Tents &amp; Gazebos for Navratri Garba and Durga Puja 2027",
-  desc="Printed gazebos and canopy tents for garba and dandiya nights and Durga Puja pandals: pass counters, food courts, sponsor stalls and bhog counters. From 1 piece.",
+  title="Canopies &amp; Gazebos for Navratri, Garba and Durga Puja 2027",
+  desc="Printed gazebos and canopy tents for garba nights and Durga Puja pandals: pass counters, food courts, sponsor stalls, bhog counters. From 1 piece.",
   eyebrow="Navratri 2027 · from Thursday 30 September",
   h1="Canopies for <em>Navratri, Garba &amp; Durga Puja</em>",
   lead="Pass counters, food courts and sponsor stalls for nine nights of garba and dandiya, and bhog and help counters for Durga Puja pandals. Bright printed canopies, made in our own factory and delivered across Mumbai and India.",
@@ -150,8 +150,8 @@ PAGES = [
  ),
  dict(
   slug="wedding-gazebo-tents", name="Weddings &amp; Functions", short="weddings and functions",
-  title="Wedding Gazebo Tents – Mehendi, Haldi &amp; Lawn Functions | Mumbai",
-  desc="White and printed gazebo tents for weddings: mehendi and haldi seating, welcome and gift counters, photo booths and buffet counters. Wholesale for decorators and tent houses.",
+  title="Wedding Gazebo Tents for Mehendi, Haldi &amp; Lawns | Mumbai",
+  desc="White and printed gazebo tents for weddings: mehendi and haldi seating, welcome counters, photo booths and buffets. Wholesale for decorators.",
   eyebrow="Weddings · mehendi · haldi · sangeet · receptions",
   h1="Gazebo Tents for <em>Weddings &amp; Functions</em>",
   lead="White gazebos for mehendi and haldi seating, welcome and gift counters, photo booths and buffet counters at lawn, terrace and society-ground weddings. Plain or printed, from 1 piece, with wholesale rates for decorators and tent houses.",
@@ -185,8 +185,8 @@ PAGES = [
  ),
  dict(
   slug="caterer-food-stall-gazebos", name="Caterers &amp; Food Stalls", short="caterers and food stalls",
-  title="Gazebos &amp; Canopies for Caterers, Buffets and Food Stalls | Mumbai",
-  desc="Gazebo tents for caterers and food stalls: buffet lines, live counters, dessert and drinks counters and prep areas, printed with your name. From 1 piece, made in Bhiwandi.",
+  title="Gazebos for Caterers, Buffets &amp; Food Stalls | Mumbai",
+  desc="Gazebo tents for caterers and food stalls: buffet lines, live counters, drinks counters and prep areas, printed with your name. From 1 piece.",
   eyebrow="Caterers · live counters · food stalls",
   h1="Gazebos for <em>Caterers &amp; Food Stalls</em>",
   lead="Buffet lines, live counters, dessert and drinks counters and a covered prep area for outdoor catering, printed with your business name so every event advertises you. From 1 piece, with wholesale rates for several.",
@@ -220,8 +220,8 @@ PAGES = [
  ),
  dict(
   slug="mela-marathon-public-event-canopies", name="Melas, Marathons &amp; Public Events", short="melas, marathons and public events",
-  title="Canopy Tents for Melas, Marathons, Fests &amp; Society Events | Mumbai",
-  desc="Printed canopy tents and gazebos for event organisers: registration and bib collection, water stations, medical posts, sponsor villages and mela stalls. From 1 piece.",
+  title="Canopy Tents for Melas, Marathons &amp; Fests | Mumbai",
+  desc="Printed canopy tents and gazebos for organisers: registration and bib collection, water stations, medical posts and mela stalls. From 1 piece.",
   eyebrow="Melas · marathons · college fests · society events",
   h1="Canopies for <em>Melas, Marathons &amp; Public Events</em>",
   lead="Registration desks, water stations, medical posts, sponsor villages and rows of stalls for public events, printed with the event and sponsor names. Made in our own Bhiwandi factory and delivered across Mumbai and India.",
@@ -257,8 +257,8 @@ PAGES = [
 
 HUB = dict(
   slug="festival-event-gazebos",
-  title="Gazebos for Festivals, Weddings &amp; Events – Manufacturer, Mumbai",
-  desc="Gazebos and canopy tents for Ganeshotsav, Navratri, Durga Puja, weddings, caterers and public events. Printed or plain, from 1 piece, made in our Bhiwandi factory.",
+  title="Gazebos for Festivals, Weddings &amp; Events | Mumbai Maker",
+  desc="Gazebos and canopy tents for Ganeshotsav, Navratri, Durga Puja, weddings, caterers and public events. Printed or plain, from 1 piece.",
   eyebrow="Ganeshotsav · Navratri · weddings · caterers · events",
   h1="Gazebos for <em>Festivals, Weddings &amp; Events</em>",
   lead="Folding gazebos and canopy tents for mandals, garba organisers, wedding decorators, caterers and event teams, printed with your name and sponsors or left plain. From 1 piece, made in our own Bhiwandi factory and delivered across India.",
