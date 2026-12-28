@@ -57,3 +57,7 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 ## Festival & event gazebo pages (27 Dec 2026)
 - `festival-event-gazebos.html` (hub) and `events/*.html` (Ganeshotsav mandals, Navratri/garba/Durga Puja, weddings, caterers, melas/marathons/public events) are built by `python3 tools/gen-event-pages.py`. Edit `PAGES`, `PRICE_ROWS` and `FESTIVAL_DATES` there and re-run; don't edit the HTML by hand. Prices, minimums and lead times repeat `gazebo-tents.html` / `faq.html`, so update both when they change. Festival dates (Ganesh Chaturthi 4 Sep 2027, Navratri from 30 Sep 2027) were checked on 26 Dec 2026; refresh them each year.
 - Linked from every footer ("For businesses" → Festival & event gazebos), `gazebo-tents.html`, `gazebo-tent-colours.html`, `industries/event-exhibition-agencies.html`, `areas-we-serve.html`, the Mumbai and Kalyan-Dombivli hubs (strings in `tools/gen-mumbai-hubs.py`) and `sitemap.xml`.
+
+## Sitemap dates (28 Dec 2026)
+- `python3 tools/update-sitemap-lastmod.py` sets every `<lastmod>` in `sitemap.xml` to the date its page was last committed. Run it (and commit) after page changes, right before a deploy, so Google sees which pages changed.
+- Links between pages use clean addresses (`about`, `../products`, `/` for home), never `.html`, so Google keeps one copy of each page. The generator scripts still write `.html` links: after running any `tools/gen-*.py`, run `python3 tools/clean-links.py`, then `tools/update-sitemap-lastmod.py` once the changes are committed.
