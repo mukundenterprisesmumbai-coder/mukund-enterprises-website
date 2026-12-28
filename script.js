@@ -23,7 +23,7 @@ document.addEventListener('click', ev => {
   const a = ev.target.closest('a'); if (!a) return;
   if (a.matches('[data-wa]')) track(a.closest('.price') ? 'price_request' : 'whatsapp_click', { label: (a.dataset.wa || '').slice(0, 90) });
   else if ((a.getAttribute('href') || '').startsWith('tel:')) track('call_click', { label: a.getAttribute('href') });
-  else if (/contact\.html\?/.test(a.getAttribute('href') || '')) track('quote_click', { label: decodeURIComponent((a.getAttribute('href').split('product=')[1] || '')).slice(0, 90) });
+  else if (/contact(\.html)?\?/.test(a.getAttribute('href') || '')) track('quote_click', { label: decodeURIComponent((a.getAttribute('href').split('product=')[1] || '')).slice(0, 90) });
 }, true);
 
 // floating call button, stacked above the WhatsApp button (same number)

@@ -60,3 +60,4 @@ Owner is non-technical: explain changes in plain language and show a preview aft
 
 ## Sitemap dates (28 Dec 2026)
 - `python3 tools/update-sitemap-lastmod.py` sets every `<lastmod>` in `sitemap.xml` to the date its page was last committed. Run it (and commit) after page changes, right before a deploy, so Google sees which pages changed.
+- Links between pages use clean addresses (`about`, `../products`, `/` for home), never `.html`, so Google keeps one copy of each page. The generator scripts still write `.html` links: after running any `tools/gen-*.py`, run `python3 tools/clean-links.py`, then `tools/update-sitemap-lastmod.py` once the changes are committed.
