@@ -417,8 +417,13 @@ def region_page(skey, st, r):
     seats = f" · {r['seats']} of its {st['seats']} seats are in {rname}" if r.get("seats") else ""
     tag = "" if sname in rname else f", {st['short']}"
     title = f"Election Umbrellas & Canopies – {rname}{tag} {st['when'][-4:]}"
-    desc = (f"Party-colour umbrellas, canopy tents and gazebos for {rname}{'' if sname in rname else f' ({sname})'}: {r['cities']}. "
-            f"Delivery to all {n} districts with a GST invoice.")
+    if len(title) > 60:  # keep titles short enough for Google to show in full
+        title = f"Election Umbrellas & Canopies – {rname} {st['when'][-4:]}"
+    cities3 = ", ".join(c.strip() for c in r["cities"].replace(" and ", ", ").split(",")[:3])
+    desc = (f"Party-colour umbrellas, canopies and gazebos for {rname}{'' if sname in rname else f' ({sname})'}: {cities3}. "
+            f"All {n} districts, GST invoice.")
+    if len(desc) > 155:
+        desc = f"Party-colour umbrellas, canopies and gazebos for {rname}: {cities3}. All {n} districts, GST invoice."
     first_city = r["cities"].split(",")[0]
     transit_q = ("How long does delivery take?",
                  delivery_text(r["transit"], rname) + (" Hill towns can take longer when roads are affected by weather." if r.get("hills") else ""))
@@ -517,7 +522,7 @@ def new_state_page(skey, st):
     towns = all_towns(st["divisions"])
     title = f"Election Umbrellas & Canopies – {sname} {st['when'][-4:]}"
     top = st["top"]
-    desc = f"Party-colour umbrellas, canopy tents and gazebos for the {sname} elections: {top} and every other town. GST invoice, all-India delivery."
+    desc = f"Party-colour umbrellas, canopies and gazebos for the {sname} elections: {top} and every town. GST invoice."
     unit_pl = "talukas" if st["unit"] == "taluka" else "districts"
     faqs = [
         (f"Do you deliver election umbrellas everywhere in {sname}?",

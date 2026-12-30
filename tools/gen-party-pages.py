@@ -274,7 +274,7 @@ def hub_page():
     p = ""
     url = SITE + "political-party-umbrellas"
     title = "Political Party Umbrella Manufacturer – Printed with Symbol"
-    desc = "Party umbrella manufacturer in Mumbai: umbrellas, canopies and gazebos printed with party colours, symbol and candidate name. Bulk orders, all-India delivery."
+    desc = "Party umbrella manufacturer in Mumbai: umbrellas, canopies and gazebos printed with party colours, symbol and candidate name. Bulk, all-India delivery."
     faqs = [
         ("Are you a manufacturer of political party umbrellas?", "Yes. We stitch and print party umbrellas in our own factory in Bhiwandi, near Mumbai, with a booking office in Kalbadevi. During the season the factory runs round the clock, so large campaign orders are made in-house without waiting for an outside printer."),
         ("Which parties do you print umbrellas for?", "Any registered party, independent candidates and their campaign agencies. Regular orders come from BJP, Congress, AAP, Samajwadi Party, BSP, Shiv Sena, NCP, MNS, TMC, DMK, AIADMK and Akali Dal units."),
