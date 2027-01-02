@@ -22,6 +22,9 @@ OUT = ROOT / "assets/catalogue"
 VERSION = "2026"  # part of the image file names' query string; change when the PDF changes
 E = html.escape
 
+# Pages whose picture changed get a new file name (photos are cached for 30 days).
+IMAGE_NAMES = {16: "16-v2"}
+
 PAGE_TITLES = [
     "Cover", "About us", "Why promotional umbrellas", "Hand-held logo umbrellas",
     "Outdoor & large-format", "Folding umbrellas", "Rain & sun bestsellers",
@@ -53,7 +56,7 @@ assert len(doc) == len(PAGE_TITLES), f"PDF has {len(doc)} pages, PAGE_TITLES has
 OUT.mkdir(exist_ok=True)
 texts = []
 for i, p in enumerate(doc):
-    n = f"{i + 1:02d}"
+    n = IMAGE_NAMES.get(i + 1, f"{i + 1:02d}")
     pix = p.get_pixmap(matrix=pymupdf.Matrix(1600 / p.rect.width, 1600 / p.rect.width))
     im = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB").resize((1600, 900), Image.LANCZOS)
     im.save(OUT / f"page-{n}.webp", "WEBP", quality=80, method=6)
@@ -64,7 +67,7 @@ for i, p in enumerate(doc):
 
 
 def page_div(i):
-    n = f"{i + 1:02d}"
+    n = IMAGE_NAMES.get(i + 1, f"{i + 1:02d}")
     src = f'assets/catalogue/page-{n}.webp'
     alt = E(f"Catalogue page {i + 1}: {PAGE_TITLES[i]}")
     attrs = f'src="{src}"' if i < 3 else f'data-src="{src}" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="'

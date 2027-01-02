@@ -91,7 +91,7 @@ HUBS = [
           "Local shops, political offices and event organisers"],
   why="Buying in Bhiwandi means buying straight from the factory: no middleman, factory pricing and the shortest turnaround we offer.",
   occasions="Peak season (after Diwali through August, when the factory runs 24/7), dealer meets, safety weeks, Ganeshotsav and elections.",
-  pickup="Collect from our factory outlet: C-14, Gala No. 104, Parashnath Complex, Dapoda Road (by appointment).",
+  pickup="Collect from our factory outlet: C-14, Gala No. 201, Parasnath Compound, Dapoda Road (by appointment).",
   faq_extra=("Can I visit the factory?", "Yes, by appointment. After Diwali through August the Bhiwandi factory runs 24/7 and you can see samples and production."),
  ),
  dict(slug="vasai-virar-palghar", name="Vasai-Virar &amp; Palghar", short="Vasai-Virar",
@@ -217,7 +217,7 @@ def page(h):
       {"@context": "https://schema.org", "@type": "Service", "name": f"Printed canopy tents, gazebos and umbrellas in {nm} with 2-day delivery",
        "serviceType": "Promotional canopy tent, gazebo and umbrella printing",
        "provider": {"@type": "LocalBusiness", "name": "Mukund Enterprises", "url": "https://shadowumbrellas.in/", "telephone": "+919137878456",
-         "address": {"@type": "PostalAddress", "streetAddress": "C-14, Gala No. 104, Parashnath Complex, Dapoda Road", "addressLocality": "Bhiwandi", "postalCode": "421302", "addressRegion": "MH", "addressCountry": "IN"}},
+         "address": {"@type": "PostalAddress", "streetAddress": "C-14, Gala No. 201, Parasnath Compound, Dapoda Road", "addressLocality": "Bhiwandi", "postalCode": "421302", "addressRegion": "MH", "addressCountry": "IN"}},
        "areaServed": [{"@type": "Place", "name": a.strip()} for a in esc_json(h["areas"]).replace(" and ", ", ").split(",")]},
     ]
     ldh = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)
