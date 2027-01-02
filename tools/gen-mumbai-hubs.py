@@ -12,8 +12,8 @@ PH = "+91 91378 78456"
 PRICES = [
     ("Printed 10x10 ft pop-up canopy", "from ₹4,950 · from 1 pc", "../products/pop-up-canopy-10x10.html"),
     ("Printed gazebo tent", "from ₹5,220 · from 1 pc", "../products/gazebo-tent.html"),
-    ("Big umbrella for stall &amp; shop", "from ₹1,799 · min. 144 plain / 300 printed", "../products/vendor-umbrella.html"),
-    ("Logo-printed garden umbrella", "from ₹1,000 (6 ft) · min. 144 plain / 300 printed", "../products/garden-umbrella-with-stand.html"),
+    ("Big umbrella for stall &amp; shop", "from ₹1,799 · plain from 1 pc / printed min. 300", "../products/vendor-umbrella.html"),
+    ("Logo-printed garden umbrella", "from ₹1,000 (6 ft) · plain from 1 pc / printed min. 300", "../products/garden-umbrella-with-stand.html"),
     ("Logo-printed umbrellas", "from ₹269 · min. 300 pcs", "../promotional-umbrellas.html"),
     ("Printed promotional table", "from ₹2,961 · min. 144 plain / 300 printed", "../products/promotional-advertising-table.html"),
 ]
@@ -192,7 +192,7 @@ def faq_list(h):
          f"Yes. For standard sizes and regular quantities, your printed canopy, gazebo or umbrella reaches {h['short']} within 2 days of mock-up approval and advance payment. For large bulk orders we confirm the date in the quote."),
         h["faq_extra"],
         ("What is the minimum order?",
-         "Canopy tents and gazebos: from 1 piece. Stall umbrellas, garden umbrellas and promotional tables: 144 pieces plain or 300 with your logo. Logo-printed umbrellas: 300 pieces."),
+         "Canopy tents, gazebos, and plain stall and garden umbrellas: from 1 piece. Stall and garden umbrellas with your logo: 300 pieces. Promotional tables: 144 pieces plain or 300 with your logo. Logo-printed umbrellas: 300 pieces."),
         ("How do I get a price?",
          f"WhatsApp {PH} with the product, quantity, your {h['short']} location, the event date and your logo. We usually reply within 15 minutes."),
     ]
@@ -273,7 +273,7 @@ def page(h):
 <section class="alt">
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">What we make</p><h2>Products for <em>{h['name']}</em></h2></div>
-    <div class="grid g5"><a class="card" href="../canopy-tent-printing.html"><p class="label">2-day delivery</p><h3>Printed canopy tents</h3><p>6x6 to 10x20 ft · from 1 piece</p></a><a class="card" href="../gazebo-tents.html"><p class="label">2-day delivery</p><h3>Gazebo tents</h3><p>Pop-up gazebos · from 1 piece</p></a><a class="card" href="../products/vendor-umbrella.html"><p class="label">2-day delivery</p><h3>Big stall umbrellas</h3><p>For shops and stalls · 144 plain / 300 printed</p></a><a class="card" href="../promotional-garden-umbrellas.html"><p class="label">2-day delivery</p><h3>Promotional garden umbrellas</h3><p>6, 7 &amp; 8 ft · 144 plain / 300 printed</p></a><a class="card" href="../promotional-umbrellas.html"><p class="label">Bulk</p><h3>Promotional umbrellas</h3><p>Logo printed · from 300 pieces</p></a></div>
+    <div class="grid g5"><a class="card" href="../canopy-tent-printing.html"><p class="label">2-day delivery</p><h3>Printed canopy tents</h3><p>6x6 to 10x20 ft · from 1 piece</p></a><a class="card" href="../gazebo-tents.html"><p class="label">2-day delivery</p><h3>Gazebo tents</h3><p>Pop-up gazebos · from 1 piece</p></a><a class="card" href="../products/vendor-umbrella.html"><p class="label">2-day delivery</p><h3>Big stall umbrellas</h3><p>For shops and stalls · plain from 1 piece</p></a><a class="card" href="../promotional-garden-umbrellas.html"><p class="label">2-day delivery</p><h3>Promotional garden umbrellas</h3><p>6, 7 &amp; 8 ft · plain from 1 piece</p></a><a class="card" href="../promotional-umbrellas.html"><p class="label">Bulk</p><h3>Promotional umbrellas</h3><p>Logo printed · from 300 pieces</p></a></div>
   </div>
 </section>
 <section>

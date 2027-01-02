@@ -335,7 +335,7 @@ def products_table():
             '<tr><th><a href="../products/canopy-tent-with-side-walls.html">Canopy tent with side walls</a></th><td>Booths in wind, rain or cold · from 1 pc</td></tr>'
             '<tr><th><a href="../gazebo-tents.html">Gazebo tents</a></th><td>Campaign offices and help desks · from ₹5,220</td></tr>'
             '<tr><th><a href="../products/promotional-advertising-table.html">Printed promo table</a></th><td>Voter help desks and booth tables · from ₹2,961 · min. 144 plain / 300 printed</td></tr>'
-            '<tr><th><a href="../products/vendor-umbrella.html">Big stall umbrella</a></th><td>Shade over a booth table · from ₹1,799 · min. 144 plain / 300 printed</td></tr>'
+            '<tr><th><a href="../products/vendor-umbrella.html">Big stall umbrella</a></th><td>Shade over a booth table · from ₹1,799 · plain from 1 pc / printed min. 300</td></tr>'
             '</table>'
             '<p style="margin-top:12px"><small>Starting prices incl. GST (5% on umbrellas, 18% on canopies, gazebos, tables and stands), delivery extra. Final price depends on quantity and printing.</small></p>')
 
